@@ -1,0 +1,46 @@
+{
+    "criteria": {
+        "deflected_attack_offhand": {
+            "trigger": "entity_hurt_player",
+            "conditions": {
+                "damage": {
+                    "blocked": true
+                },
+                "player": {
+                    "equipment": {
+                        "offhand": {
+                            "items": "shield",
+                            "predicates": {
+                                "custom_data": "{serpentine_guard:1}"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "deflected_attack_mainhand": {
+            "trigger": "entity_hurt_player",
+            "conditions": {
+                "damage": {
+                    "blocked": true
+                },
+                "player": {
+                    "equipment": {
+                        "mainhand": {
+                            "items": "shield",
+                            "predicates": {
+                                "custom_data": "{serpentine_guard:1}"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        ["deflected_attack_mainhand","deflected_attack_offhand"]
+    ],
+    "rewards": {
+        "function": "derp_items:on_trigger/serpentine_guard"
+    }
+}

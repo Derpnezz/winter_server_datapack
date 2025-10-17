@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+            "items": "minecraft:scrape_pottery_sherd",
+            "predicates": {
+              "custom_data": "{blades_of_duality:1,flight_form:1}"
+            }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "derp_items:on_trigger/blades_of_duality_flight_schedule"
+  }
+}

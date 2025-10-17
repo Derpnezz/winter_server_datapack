@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+            "items": "minecraft:burn_pottery_sherd",
+            "predicates": {
+              "custom_data": "{last_ember_of_helios:1}"
+            }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "derp_items:on_trigger/last_ember_of_helios"
+  }
+}

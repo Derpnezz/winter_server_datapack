@@ -1,0 +1,27 @@
+{
+    "criteria": {
+        "requirement": {
+            "trigger": "player_hurt_entity",
+            "conditions": {
+                "damage": {
+                    "type": {
+                        "is_direct": true
+                    }
+                },
+                "player": {
+                    "equipment": {
+                        "mainhand": {
+                            "items": "golden_axe",
+                            "predicates": {
+                                "custom_data": "{terras_packcaller:1}"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "derp_items:on_trigger/terras_packcaller"
+    }
+}

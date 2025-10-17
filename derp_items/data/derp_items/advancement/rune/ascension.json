@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+            "items": "minecraft:howl_pottery_sherd",
+            "predicates": {
+              "custom_data": "{rune_of_ascension:1}"
+            }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "derp_items:on_trigger/rune/ascension"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "chest": {
+              "items": "minecraft:chainmail_chestplate",
+              "components": {
+                "minecraft:custom_data": "{reinforced_ring_mail:1}"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "derp_items:on_trigger/reinforced_ring_mail"
+  }
+}

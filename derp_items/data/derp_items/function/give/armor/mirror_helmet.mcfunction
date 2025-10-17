@@ -1,0 +1,1 @@
+give @p chainmail_helmet[custom_name=[{"text":"Mirror Helm","italic":false,"color":"dark_aqua"}],lore=[[{"text":"Some stories tell of this helmet","italic":false,"color":"aqua"}],[{"text":"being crafted to defeat Medusa","italic":false,"color":"aqua"}]],enchantments={thorns:6}]

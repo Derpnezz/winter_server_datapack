@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Created by Derpnezz, this Minecraft datapack enables custom items in a unique way, allowing players to craft 'Fates' to summon meteors containing unique and powerful items.",
+    "pack_format": 81,
+    "supported_formats": [81,81]
+  }
+}

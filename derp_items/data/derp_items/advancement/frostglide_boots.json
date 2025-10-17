@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "frostglide_boots": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "feet": {
+              "items": "minecraft:netherite_boots",
+              "predicates": {
+                "minecraft:custom_data": "{frostglide_boots:1}"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "derp_items:on_trigger/frostglide_boots"
+  }
+}

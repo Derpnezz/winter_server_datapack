@@ -1,0 +1,1 @@
+execute positioned ^ ^-1 ^ run function derp_items:on_trigger/rune/return_blockcheck

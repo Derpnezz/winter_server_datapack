@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "dragonscale_leggings": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "legs": {
+              "items": "minecraft:netherite_leggings",
+              "components": {
+                "minecraft:custom_data": "{dragonscale_leggings:1}"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "derp_items:on_trigger/dragonscale_leggings"
+  }
+}

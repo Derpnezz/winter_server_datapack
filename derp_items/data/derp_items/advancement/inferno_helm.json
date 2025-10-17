@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "inferno_helm": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "equipment": {
+            "head": {
+              "items": "minecraft:netherite_helmet",
+              "predicates": {
+                "minecraft:custom_data": "{inferno_helm:1}"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "derp_items:on_trigger/inferno_helm"
+  }
+}

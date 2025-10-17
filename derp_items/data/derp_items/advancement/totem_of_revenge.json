@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "totem_of_revenge": {
+      "trigger": "minecraft:used_totem",
+      "conditions": {
+        "item": {
+          "items": "minecraft:totem_of_undying",
+          "predicates": {
+            "minecraft:custom_data": "{totem_of_revenge:1}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "derp_items:on_trigger/totem_of_revenge"
+  }
+}

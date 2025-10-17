@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "totem_of_revenge": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "flags": {
+            "is_on_ground": false
+          },
+          "equipment": {
+            "mainhand": {
+              "items": "minecraft:stone_axe",
+              "components": {
+                "minecraft:custom_data": "{witherbone_cleaver:1}"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "derp_items:on_trigger/witherbone_cleaver"
+  }
+}

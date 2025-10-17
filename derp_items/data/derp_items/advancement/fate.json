@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": "Consume a Fate",
+    "description": "A godly meteor has been called upon this land...",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:nether_star",
+          "components": {
+            "custom_data": "{fate:1}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "derp_items:fate/upon_consume",
+    "experience": 1000
+  }
+}
