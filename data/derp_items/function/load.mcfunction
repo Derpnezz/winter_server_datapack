@@ -22,3 +22,5 @@ scoreboard players add #pair_id recall_pair 1
 scoreboard objectives add recall_timer dummy recall_timer
 scoreboard objectives add tether_timer dummy tether_timer
 scoreboard objectives add silencing_timer dummy silencing_timer
+scoreboard objectives add can_consume_fate dummy
+scoreboard players set #can_consume_fate can_consume_fate 1

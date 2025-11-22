@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "joined_world": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "derp_items:support_fate",
+      "derp_items:armor_fate",
+      "derp_items:weapon_fate"
+    ]
+  }
+}

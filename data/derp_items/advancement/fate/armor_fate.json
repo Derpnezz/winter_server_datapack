@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "armor_fate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:nether_star",
+          "components": {
+            "minecraft:custom_data": "{armor_fate:1}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "derp_items:fate/armor_fate/upon_consume"
+  }
+}

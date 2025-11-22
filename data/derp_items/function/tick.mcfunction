@@ -3,9 +3,13 @@
 scoreboard players add #fate_summon_timer fate_summon_timer 1
 execute store result bossbar coords value run scoreboard players get #fate_summon_timer fate_summon_timer
 # when bossbar gets full, executing summoning
-execute as @e[name="FATE SPAWN LOCATION",type=armor_stand] at @s run function derp_items:fate/particles_beam
-execute if score #fate_summon_timer fate_summon_timer matches 100 as @e[name="FATE SPAWN LOCATION"] at @s run function derp_items:fate/spawn
-execute if score #fate_summon_timer fate_summon_timer matches 100 run advancement revoke @a only derp_items:fate
+execute as @e[name="FATE SPAWN LOCATION",type=marker] at @s run function derp_items:fate/particles_beam
+# matches number is the amount of ticks, use 18000 for 15 minutes, 6000 for 5 minutes
+execute as @e[tag=armor_fate_stand,name="FATE SPAWN LOCATION",type=marker] if score #fate_summon_timer fate_summon_timer matches 6000 at @s run function derp_items:fate/armor_fate/item_summon
+execute as @e[tag=weapon_fate_stand,name="FATE SPAWN LOCATION",type=marker] if score #fate_summon_timer fate_summon_timer matches 6000 at @s run function derp_items:fate/weapon_fate/item_summon
+execute as @e[tag=support_fate_stand,name="FATE SPAWN LOCATION",type=marker] if score #fate_summon_timer fate_summon_timer matches 6000 at @s run function derp_items:fate/support_fate/item_summon
+execute if score #fate_summon_timer fate_summon_timer matches ..101 run execute as @e[name="FATE SPAWN LOCATION",type=marker] at @s run fill ~-1 ~ ~-1 ~1 319 ~1 air
+
 
 scoreboard players add @a chains_of_cerberus 1
 scoreboard players add @a recall_timer 1

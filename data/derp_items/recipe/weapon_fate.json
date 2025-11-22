@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond_sword",
+    "minecraft:netherite_ingot",
+    "minecraft:end_crystal",
+    "minecraft:blaze_rod",
+    "minecraft:heavy_core",
+    "minecraft:heart_of_the_sea",
+    "minecraft:end_crystal",
+    "minecraft:paper",
+    "minecraft:diamond_axe"
+  ],
+  "result": {
+    "components": {
+      "minecraft:custom_data": "{weapon_fate:1}",
+      "minecraft:food": {
+        "nutrition": 0,
+        "saturation": 0,
+        "can_always_eat": true
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:item_model": "texture:weapon_fate",
+      "minecraft:consumable": {
+        "has_consume_particles": false
+      },
+      "minecraft:custom_name": {
+        "text": "Fate of Weaponry",
+        "color": "#ba2930",
+        "bold": true,
+        "italic": false
+      }
+    },
+    "count": 1,
+    "id": "minecraft:nether_star"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "support_fate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:nether_star",
+          "components": {
+            "minecraft:custom_data": "{support_fate:1}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "derp_items:fate/support_fate/upon_consume"
+  }
+}
